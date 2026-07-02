@@ -1,3 +1,6 @@
+Live Demo:
+[https://your-frontend-url.con](https://sun-mall-chips.vercel.app/)
+
 # 🥔 SunMall Chips Landing Page
 
 A modern product landing page inspired by a chips brand UI, built using **HTML5**, **SCSS**, **CSS Flexbox**, and **CSS Positioning**. This project was created as part of a frontend assignment to improve layout-building skills by recreating a real-world design as closely as possible.
